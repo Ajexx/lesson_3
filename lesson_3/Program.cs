@@ -1,54 +1,58 @@
 ﻿//  --  A  --  Variant of Ex-1
-//int arraySize = 10;
-//int[] myArray = new int[arraySize];
+// int arraySize = 10;
+// int[] myArray = new int[arraySize];
 
-//int max = 0;
-//int min = 0;
-//int sum = 0;
-//int even = 0;
-//int odd = 0;
+// int max = myArray[0];
+// int min = myArray[0];
+// int sum = 0;
+// int even = 0;
+// int odd = 0;
 
-//for (int i = 0; i < arraySize; i++)
-//{
-//    if (i > max)
-//    {
-//        max = i;
-//    }
+// for (int i = 0; i < arraySize; i++)
+// {
+//     myArray[i] = i;
+// }
 
-//    if (i < min)
-//    {
-//        min = i;
-//    }
+// for (int i = 0; i < arraySize; i++)
+// {
+//     if (myArray[i] > max)
+//     {
+//         max = myArray[i];
+//     }
 
-//    if (i % 2 == 0)
-//    {
-//        even++;
-//    }
-//    else
-//    {
-//        odd++;
-//    }
+//     if (myArray[i] < min)
+//     {
+//         min = myArray[i];
+//     }
 
-//    sum += i;
-//    myArray[i] = i;
-//}
+//     if (myArray[i] % 2 == 0)
+//     {
+//         even++;
+//     }
+//     else
+//     {
+//         odd++;
+//     }
 
-//int average = sum / arraySize;
+//     sum += myArray[i];
+// }
 
-//Console.Write("Array: ");
+// double average = (double)sum / arraySize;
 
-//for (int i = 0; i < arraySize; i++)
-//{
-//    Console.Write(myArray[i] + " ");
-//}
+// Console.Write("Array: ");
 
-//Console.WriteLine();
-//Console.WriteLine("Max: " + max);
-//Console.WriteLine("Min: " + min);
-//Console.WriteLine("Sum: " + sum);
-//Console.WriteLine("Average: " + average);
-//Console.WriteLine("Even numbers: " + even);
-//Console.WriteLine("Odd numbers: " + odd);
+// for (int i = 0; i < arraySize; i++)
+// {
+//     Console.Write(myArray[i] + " ");
+// }
+
+// Console.WriteLine();
+// Console.WriteLine("Max: " + max);
+// Console.WriteLine("Min: " + min);
+// Console.WriteLine("Sum: " + sum);
+// Console.WriteLine("Average: " + average);
+// Console.WriteLine("Even numbers: " + even);
+// Console.WriteLine("Odd numbers: " + odd);
 
 // --  B  --  Variant of Ex-1
 
@@ -103,21 +107,24 @@
 
 //for (int i = 0; i < arraySize; i++)
 //{
+//    if (myArray[i] > myArray[max_index])
+//    {
+//        max_index = i;
+//    }
 
 //    if (myArray[i] < 0)
 //    {
 //        myArray[i] = 0;
 //        neg++;
+//    }
+//    else if (myArray[i] == 0)
+//    {
 //        zero++;
 //    }
+
 //    else
 //    {
 //        pos++;
-//    }
-
-//    if (myArray[i] > myArray[max_index])
-//    {
-//        max_index = i;
 //    }
 //}
 //Console.WriteLine();
@@ -126,6 +133,7 @@
 //{
 //    Console.Write(myArray[i] + " ");
 //}
+
 //Console.WriteLine();
 //Console.WriteLine("Positive numbers: " + pos);
 //Console.WriteLine("Negative numbers: " + neg);
@@ -135,51 +143,56 @@
 
 // --  B  --  Variant of Ex-2
 
-//int arraySize = 15;
-//int[] myArray = new int[arraySize];
-//Random random = new Random();
+// int arraySize = 15;
+// int[] myArray = new int[arraySize];
+// Random random = new Random();
 
-//int pos = 0;
-//int neg = 0;
-//int zero = 0;
+// int pos = 0;
+// int neg = 0;
+// int zero = 0;
 
-//for (int i = 0; i < arraySize; i++)
-//{
-//    myArray[i] = random.Next(-15, 16);
-//}
+// for (int i = 0; i < arraySize; i++)
+// {
+//     myArray[i] = random.Next(-15, 16);
+// }
 
-//Console.Write("Array: ");
-//for (int i = 0; i < arraySize; i++)
-//{
-//    Console.Write(myArray[i] + " ");
-//}
-//Console.WriteLine();
+// Console.Write("Array: ");
+// for (int i = 0; i < arraySize; i++)
+// {
+//     Console.Write(myArray[i] + " ");
+// }
+// Console.WriteLine();
 
-//for (int i = 0; i < arraySize; i++)
-//{
-//    if (myArray[i] < 0)
-//    {
-//        myArray[i] = 0;
-//        zero++;
-//        neg++;
-//    }
-//    else
-//    {
-//        pos++;
-//    }
-//}
-//int max_index = Array.IndexOf(myArray, myArray.Max());
-//Console.Write("Modified Array: ");
-//for (int i = 0; i < arraySize; i++)
-//{
-//    Console.Write(myArray[i] + " ");
-//}
-//Console.WriteLine();
-//Console.WriteLine("Positive numbers: "         + pos);
-//Console.WriteLine("Negative numbers: "         + neg);
-//Console.WriteLine("Zero numbers: "             + zero);
-//Console.WriteLine("Index of maximum element: " + max_index);
-//Console.WriteLine();
+// for (int i = 0; i < arraySize; i++)
+// {
+//     if (myArray[i] < 0)
+//     {
+//         myArray[i] = 0;
+//         neg++;
+//     }
+
+//     else if (myArray[i] == 0)
+//     {
+//         zero++;
+//     }
+
+//     else
+//     {
+//         pos++;
+//     }
+// }
+// int max_index = Array.IndexOf(myArray, myArray.Max());
+// Console.Write("Modified Array: ");
+// for (int i = 0; i < arraySize; i++)
+// {
+//     Console.Write(myArray[i] + " ");
+// }
+// Console.WriteLine();
+// Console.WriteLine("Positive numbers: " + pos);
+// Console.WriteLine("Negative numbers: " + neg);
+// Console.WriteLine("Zero numbers: " + zero);
+// Console.WriteLine("Index of maximum element: " + max_index);
+// Console.WriteLine();
 
 // --  A  --  Variant of Ex-3
 
